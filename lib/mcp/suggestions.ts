@@ -729,6 +729,16 @@ export const MCP_SUGGESTIONS: McpSuggestion[] = [
     icon: 'lucide:trophy',
     popularity: 65,
   },
+  {
+    id: 'sug-healthvietnam',
+    name: 'Health Vietnam',
+    description: 'Zero-auth clinical calculators, health quizzes, and Vietnam medical directory (12 read-only tools, Zero-PHI)',
+    type: 'http',
+    category: 'search-data',
+    url: 'https://healthvietnam.com/mcp',
+    icon: 'lucide:heart-pulse',
+    popularity: 56,
+  },
 
   // ── Media ──────────────────────────────────────────────────
   {
